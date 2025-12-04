@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Сторінка про Вівчарок</title>
+
+  <style>
+    #accordion {
+      clear: both;
+    }
+
+    .accordion {
+      width: 300px;
+      border: 1px solid #666;
+      margin: 15px 0;
+      background: #eee;
+    }
+    .acc-header {
+      padding: 10px;
+      background: #bbb;
+      cursor: pointer;
+    }
+    .acc-body {
+      display: none;
+      padding: 10px;
+      background: #ddd;
+    }
+    .accordion:active .acc-body{
+      display: block;
+    }
+  </style>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1 style="border-bottom: 3px solid green;">Вівчарки</h1>
+
+  <div id="positioned">Абсолютне позиціонування</div>
+  <div id="info-block">
+    <p>Вівчарки — це службові собаки, відомі своїм інтелектом та витривалістю.</p>
+    <p class="highlight">Найвідоміші породи: німецька, бельгійська та східноєвропейська вівчарки.</p>
+  </div>
+
+  <div> 
+    <h2>Зображення</h2>
+    <div class="img-float img1">img 1</div>
+    <div class="img-float img2">img 2</div>
+    <p>Текст, який обтікає зображення з використанням float...</p>
+  </div>
+
+  <div id="accordion">
+    <h2>Спойлер</h2>
+    <div class="accordion">
+    <div class="acc-header">Натисніть для розгортання</div>
+    <div class="acc-body">Вівчарки мають виняткові навички роботи з людьми та худобою.</div>
+  </div>
+
+</body>
+</html>
